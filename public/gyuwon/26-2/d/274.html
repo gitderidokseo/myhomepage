@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노인복지론 — 기말 학습자료</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#faf9f7;--surface:#ffffff;--ink:#1b1a19;--muted:#6c6762;--faint:#8f8a84;
+  --line:#e7e3dc;--line-soft:#f0ece6;
+  --accent:#0d7a6f;--accent-ink:#0d7a6f;--accent-soft:#e8f4f2;
+  --code-bg:#f4f1ec;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#16171a;--surface:#1e2024;--ink:#e9e6e1;--muted:#a7a29b;--faint:#8b857e;
+    --line:#32353b;--line-soft:#282b30;
+    --accent:#58c2b4;--accent-ink:#7ad2c5;--accent-soft:#1c2f2d;
+    --code-bg:#22252a;
+  }
+}
+body{background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","\B9D1\C740 \ACE0\B515",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.8;-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding-block:40px;padding-left:20px;padding-right:20px}
+h1{font-size:1.85rem;line-height:1.3;margin:0 0 26px;padding-bottom:16px;border-bottom:3px solid var(--accent);
+  letter-spacing:-.02em;font-weight:750}
+h2{font-size:1.25rem;margin:44px 0 14px;padding-left:13px;border-left:4px solid var(--accent);
+  line-height:1.4;letter-spacing:-.01em;font-weight:700}
+h3{font-size:1.05rem;margin:28px 0 9px;color:var(--accent-ink);font-weight:700}
+h4{font-size:.97rem;margin:20px 0 7px;font-weight:700}
+h5,h6{font-size:.92rem;margin:16px 0 6px;font-weight:700;color:var(--muted)}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 15px;padding-left:24px}
+li{margin-bottom:7px}
+li>ul,li>ol{margin-top:7px;margin-bottom:4px}
+strong{font-weight:700}
+em{font-style:italic}
+del{color:var(--faint)}
+a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"D2Coding",monospace;font-size:.89em;
+  background:var(--code-bg);padding:2px 6px;border-radius:4px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:15px 17px;overflow-x:auto;margin:18px 0;line-height:1.6}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre}
+blockquote{margin:18px 0;padding:13px 18px;border-left:4px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 8px 8px 0}
+blockquote p:last-child{margin-bottom:0}
+blockquote h1,blockquote h2,blockquote h3{margin-top:4px;border:0;padding:0}
+blockquote h1{font-size:1.25rem;margin-bottom:6px;padding-bottom:0}
+blockquote h2{font-size:1.1rem;margin-bottom:6px}
+.tablewrap{overflow-x:auto;margin:18px 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:420px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--line-soft);font-weight:700;font-size:.85rem}
+td:first-child{font-weight:600}
+footer.gen{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
+  font-size:.8rem;color:var(--faint)}
+@media (max-width:520px){
+  body{font-size:15px}
+  .wrap{padding-block:28px}
+  h1{font-size:1.42rem}
+  h2{font-size:1.1rem}
+}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.55}
+  .wrap{padding:0;max-width:none}
+  h2,h3{page-break-after:avoid}
+  pre,blockquote,table,.tablewrap{page-break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>노인복지론 — 기말 학습자료</h1>
+<blockquote><p><strong>시험</strong> ★★★ <strong>대면, 12/9(수) 유력</strong> (11/18 "12/9 또는 12/10", 11/25 "그다음 주 수요일, 이 강의실") · ★★★ <strong>논증형 문제 소수</strong> <strong>범위</strong> 중간고사 이후 — 7장 우울 · 8장 자살 · 10장 치매돌봄(+펄린 모형) · 11장 인권과 학대 · 12장 빈곤 · 13장 죽음과 사별(+복잡성 애도) · 14장(마지막 강의, 아직 정리 전) <strong>출처</strong> <code>8주차 1019·1021</code>, <code>9주차 1026</code>, <code>10주차 1102·1104</code>, <code>11주차 1109·1111</code>, <code>12주차 1116·1118</code>, <code>13주차 1123·1125</code> 정리 노트, 오프라인활동 모범답안(1116·1123)</p>
+<p><strong>별표</strong> ★★★ 교수님이 직접 강조·출제 언급 / ★★ 핵심 / ★ 보충 ⚠ 10/28 오프라인(자살 실습) 녹음은 없어 온라인 강의 기준입니다.</p></blockquote>
+<hr>
+<h2>0. 이 시험의 성격</h2>
+<ul>
+<li>★★★ <strong>"오프라인 활동이 거의 시험 문제"</strong> — 학기 초부터 안내된 원칙. 매주 오프라인 실습 질문을 그대로 준비</li>
+<li>★★★ <strong>"이런 조건과 문제가 주어지면 한 시간 안에 두 페이지 정도로 논증할 수 있어야 한다."</strong> (11/18) → <strong>서론 - 본론(왜, 왜, 왜: 1·2·3) - 결론</strong></li>
+<li>★★★ A와 B 중 고르는 건 어렵지 않다. <strong>왜 그런지 말이 되느냐</strong>가 중요 / 정책엔 늘 <strong>철학과 재정</strong>이 함께 작동</li>
+<li>★★ 교수님이 반복한 <strong>세 원칙</strong>: ① 일상적 접점에서 <strong>알아차리고 연결</strong>하는 것이 가장 중요 ② <strong>확신을 기다리지 않는다</strong> (감지가 근거) ③ <strong>시혜가 아니라 권리</strong></li>
+<li>★★ 수치는 <strong>"방향만 기억하라"</strong> (11장) — 숫자 하나하나보다 <strong>추세와 간격</strong></li>
+</ul>
+<h3>답안 틀 (외워 두기)</h3>
+<ol>
+<li><strong>서론</strong> — 사례의 핵심 문제를 한 문장으로 + 내 입장</li>
+<li><strong>본론 1·2·3</strong> — 근거마다 <strong>개념(이론·통계) + 사례 적용</strong></li>
+<li><strong>반론과 손해 보는 사람</strong> — "이 선택으로 누가 힘들어지나"까지 (★★★ 11/18 활동 지시)</li>
+<li><strong>결론</strong> — 구체적 실천(문장·조치)으로 마무리</li>
+</ol>
+<hr>
+<h2>1. 7장 노년기 우울 (8주차)</h2>
+<ul>
+<li>★★ <strong>"우울하다고 말하지 않는 우울"</strong> — 슬픔보다 <strong>신체 증상·인지 증상</strong>으로 드러남 → 인지장애로 오인
+<ul>
+<li>★ 5주차는 "인지저하를 볼 때 우울을 보라", 7장은 반대로 "<strong>우울을 볼 때 인지도 보라</strong>"</li>
+</ul></li>
+<li>★★ 슬픔 vs 우울 — <strong>지켜볼 상태 vs 개입할 상태</strong>를 가르는 <strong>네 기준</strong>: ① <strong>지속 기간과 방향</strong>(완만해지나, 계속 나빠지나) ② <strong>기능의 유지</strong>("슬퍼하면서 살아가는 것" vs "슬픔 때문에 살아가지 못하는 것") ③ <strong>자기 인식</strong>(애도 vs 무가치감) ④ <strong>삶에 대한 태도</strong>(그리움 vs 사라지기를 바람)
+<ul>
+<li>사례: 윤태섭 씨(74세) — 병원 9번 방문에도 발견되지 않음 → "<strong>만났는데도</strong> 발견되지 않았다". ③④는 미확인 → <strong>반드시 물어봐야</strong></li>
+</ul></li>
+<li>★ 가구 형태에 따른 격차가 가장 뚜렷 (독거) / 인과는 확정 못 하나 <strong>고립 → 우울</strong> 경로 (Holt-Lunstad 2015)</li>
+<li>★★ <strong>GDS(노인우울척도) = 선별이지 진단이 아니다</strong></li>
+<li>★★ 서비스 장벽 4가지: <strong>낙인 / 정상화</strong>("늙으면 다 그래" — 가족·전문직도 함) <strong>/ 비용·접근성 / 무망감</strong>("해봐야 소용없다" — 우울 특유)</li>
+<li><p>★★★ <strong>실습: 낙인을 건드리지 않고 서비스를 권하는 문장</strong> (시험 대비로 표시된 활동)</p>
+<blockquote><p>교수님 예시: "어르신, 몸이 계속 안 좋으신데 검사에서는 이상이 안 나온다고 하시잖아요. 그럴 때 <strong>잠이나 기운</strong> 문제를 같이 봐 주는 데가 있는데, <strong>제가 같이 가 드릴게요</strong>."</p></blockquote>
+<ul>
+<li><strong>권유 문장 4요소</strong>: ① 신체 호소를 <strong>부정하지 않는다</strong> ② <strong>'정신과'를 앞세우지 않는다</strong> ③ <strong>잠과 기운</strong> 같은 구체적 문제에 연결 ④ <strong>함께 가겠다</strong>고 제안</li>
+</ul></li>
+<li>★★ 좋은 질문 vs 나쁜 질문: <strong>감정을 명명하지 않고 묻기</strong>, <strong>해결책을 먼저 내밀면 대화가 끊긴다</strong></li>
+<li>★ 우울은 치료 의지(살고자 하는 욕구)에 영향 → 큰 치료를 버티기 어려움</li>
+</ul>
+<h2>2. 8장 노인 자살 (9주차)</h2>
+<ul>
+<li>★★★ 오늘의 무게중심 = <strong>3부 실천적 대응</strong> (실태·위험요인은 배경)</li>
+<li>★★ 위험요인은 <strong>단일 원인으로 설명하지 않는다</strong> — 층위가 <strong>누적·결합</strong>. 반복해 나타나는 것 = ★★ <strong>"짐이 된다는 느낌"</strong> (경제·관계·실존 모두)</li>
+<li>★★ 경고 신호 <strong>네 범주</strong> — 특히 ★★★ <strong>오래 우울하던 사람이 갑자기 평온해 보이는 변화</strong> (결정을 내린 뒤의 평온일 수 있음)
+<ul>
+<li>★★★ "목록을 외울 필요는 없다. 하나만 기억 — <strong>신호는 하나로 오지 않는다</strong>" → <strong>기록이 중요</strong> (기억은 이어 붙이지 못한다)</li>
+<li>★★ <strong>신호가 겹칠 때</strong> 위험도가 높아짐 (조병철 씨: 두 달 안에 세 가지가 한 방향)</li>
+</ul></li>
+<li>★★★ <strong>직접 물어보는 것</strong>이 가장 중요한 원칙. 답이 "그렇다"일 때 <strong>그다음 반응이 더 중요</strong>
+<ul>
+<li>★★ 조 씨의 웃음 = 안심이 아니라 <strong>물러섬</strong> (자기 말이 받아들여지지 않음을 확인)</li>
+<li>★★ 다른 대응 = <strong>들은 말을 되돌려 주는 응답</strong> (문장을 외우지 말고 세 요소로 자기 말 만들기)</li>
+</ul></li>
+<li>★★★ <strong>"확신은 보고의 조건이 아니다. 감지 단계에서 공유하는 것이 체계다."</strong> — 생활지원사가 그날 저녁 전담사회복지사에게 말한 것이 <strong>가장 중요한 행동</strong></li>
+<li>★★ <strong>위기 개입 + 배경 개입은 함께 간다</strong> — 그 상태로 몰고 간 조건(빈곤·고립·통증)까지</li>
+<li>★★ 제도 공백: <strong>사후관리 중심 접근은 노인에게 덜 작동</strong> → <strong>일상적 접점의 발견 기능</strong>이 특히 중요 / 생명지킴이</li>
+<li>★ 실습: 조 씨에게 <strong>직접 묻는 문장 3개</strong>를 써 보고 각각 어떤 답을 유도하는지 비교</li>
+<li>★ 토론: "아프고 외로우셨으니 그럴 만하다"는 왜 <strong>연령차별</strong>인가 (30대라면 그렇게 말할까?)</li>
+</ul>
+<h2>3. 10장 치매돌봄 + 펄린 모형 (10주차)</h2>
+<ul>
+<li>★★★ <strong>"클라이언트는 둘이다"</strong> — 치매 당사자 + <strong>돌보는 사람</strong>. ★★ 돌봄자를 지원하는 것이 당사자를 지원하는 <strong>가장 효과적인 방법 중 하나</strong></li>
+<li>★★ 단계별 돌봄: <strong>초기 = 자율성 유지</strong>(과도하게 대신해 주면 기능 저하를 앞당김) / 중기 = BPSD·소진 / 후기 = 삼킴·폐렴 → ★★ <strong>다음 단계를 내다본 계획</strong></li>
+<li>★★ <strong>BPSD는 문제행동이 아니라 표현</strong> — "집에 가야 한다" = <strong>안전에 대한 요구</strong>, "네가 가져갔지" = <strong>기억의 공백을 메우는 해석</strong>(미워서가 아니라 가장 가까이 있어서)
+<ul>
+<li>★★★ 오해 금지: <strong>관점의 전환은 이해를 돕는 것이지 부담을 없애는 것이 아니다</strong></li>
+</ul></li>
+<li>★★ <strong>AIP(지역사회 거주)를 비판적으로 읽기</strong> — 연간 관리비용 지역사회 약 1,734만 vs 시설 약 3,138만(1.8배) → "<strong>그 차이는 어디로 갔나?</strong>" = <strong>무급 가족 돌봄</strong></li>
+<li>★★ 부담의 <strong>다섯 층위</strong> — 특히 ⑤ <strong>정서적 양가감정</strong>(사랑·원망·죄책감 동시) = 가장 다루기 어려움</li>
+<li>★ 치매 지식 부족 25.5% → ★★ <strong>정보 제공 자체가 개입</strong></li>
+<li>★★★ <strong>펄린의 돌봄 스트레스 모형</strong> (온라인에 없던 오프라인 보충, "케어기빙 공부에 매우 중요한 모델")
+<ul>
+<li><strong>1차 스트레스</strong>(돌봄과 직접 관련: <strong>환자 상태</strong>의 심각성, 돌봄의 <strong>체력 소모</strong>, 늘 대기하는 <strong>경계(vigilance)</strong>, <strong>문제 행동</strong>) → <strong>2차 스트레스</strong>(돌봄 때문에 삶이 무너짐: <strong>인간관계 축소</strong>, <strong>사회적 역할 상실</strong> — 돌보는 딸 역할만 남음, <strong>경제 문제</strong>) → 회복탄력성의 한계를 넘으면 <strong>우울</strong></li>
+<li>★★ 같은 스트레스라도 모두 우울로 가지 않는 이유 = 중간에서 완충하는 <strong>사회적 지지</strong> — <strong>정서적</strong>(들어 주기) / <strong>정보적</strong>(치매안심센터 안내) / <strong>물질적</strong>(제도·재정)</li>
+<li>★★ 사회복지사의 역할: <strong>자조 모임(정서) / 제도 안내(정보) / 재정 지원 연결(물질)</strong> → 스트레스가 우울로 넘어가는 <strong>길목을 막는다</strong></li>
+<li>★★★ "스트레스를 <strong>나누어 분석하는 작업 자체가 사회복지사의 소중한 기술</strong>"</li>
+</ul></li>
+<li>★★ 인간중심 돌봄 4실천 (①<strong>남은 능력에 주목</strong> — 절차 기억·정서 반응은 오래 유지, 존중받는지는 느낀다)</li>
+<li>★★ 제도: <strong>서비스의 존재 ≠ 충분함</strong> (최 씨는 등급도 받고 주야간보호도 썼지만 소진) / <strong>계획의 존재 ≠ 현장의 변화</strong></li>
+<li>★★★ <strong>실습: "제가 나쁜 딸인가요"에 답하기</strong> = <strong>공감 + 재구성 + 행동의 번역 + 구체적 조치</strong> (+ 앞으로의 경과 <strong>정보 제공</strong> — 시설 입소를 미리 준비하는 것과 죄책감 속 결정은 다르다)</li>
+</ul>
+<blockquote><p>예시 문장: "그런 마음이 드시는 건 나쁜 딸이어서가 아니라, 3년 동안 혼자 너무 많은 걸 감당해 오셨기 때문이에요. 어머님이 집에 가신다는 건 지금 있는 곳이 불안하다는 신호일 수 있고, 지갑을 의심하시는 건 빈 기억을 설명하려는 거예요. 오늘 쉼터와 단기보호를 같이 알아보고, 다음 단계에 무엇이 올지도 미리 이야기해 둘게요."</p></blockquote>
+<h2>4. 11장 노인인권과 학대 (11주차)</h2>
+<ul>
+<li>★★★ <strong>사회복지 실천의 세 관점</strong>: <strong>시혜적</strong>(주는 쪽이 판단) / <strong>욕구 기반</strong>(전문가가 판단) / <strong>인권 기반</strong>(<strong>당사자</strong>가 결정의 주체)</li>
+<li>★★ <strong>선의에서 출발한 돌봄이 권리 침해로 이어지는 경우가 흔하다</strong> — 안전을 이유로 외출 제한, 위험하다며 결정에서 배제</li>
+<li>★ 인권의 세 세대: 자유 / 평등 / 연대 — 지금은 <strong>복합적으로</strong> 필요</li>
+<li>★★ 노인에게 취약한 권리: 자기결정, 신체의 자유·안전, 사생활, 재산권 (등 다섯 영역)</li>
+<li>★★ 연령차별 — 특히 ★★ <strong>내면화</strong>("내가 이 나이에 뭘") = 가장 다루기 어려움 → <strong>신고·욕구 표현으로 이어지지 않음</strong></li>
+<li>★★★ <strong>학대 판단 기준 4가지</strong>: <strong>결과 &gt; 의도</strong> / <strong>동의</strong> / <strong>힘의 불균형</strong> / <strong>반복성·패턴</strong></li>
+<li>★★★ 교수님: "<strong>예상하지 못한 통계</strong>" — 최대 학대행위자가 <strong>아들 → 배우자</strong>로 (<strong>노노학대</strong>), "<strong>방향만 기억하라</strong>"
+<ul>
+<li>★ 노인부부 가구 40.3%, 75세 이상 피해자 53.0%, 신체 43.9%·정서 43.8%, 신고 22,746건 vs 판정 7,167건, <strong>재학대 11.3%</strong> (사후관리가 중요)</li>
+</ul></li>
+<li>★★ 피해자가 말하지 않는 다섯 이유 (가족 보호, 보복·버림받음 두려움, 의존, 내면화 등)</li>
+<li>★★★ <strong>신고의 조건은 확신이 아니라 정황</strong> — 판단할 것은 학대 여부가 아니라 <strong>확인이 필요한 정황이 있느냐</strong> / 신고 ≠ 분리 / 사회복지 종사자는 <strong>신고의무자</strong></li>
+<li>★★★ 남편은 가해자인가 피해자인가 → <strong>둘 다일 수 있다</strong>. 그러나 <strong>순서: 안전 확보가 먼저</strong> (구조적 이해가 안전 조치를 미루는 이유가 되면 안 됨)</li>
+<li>★★★ <strong>기록은 해석이 아니라 사실로</strong> ("학대가 의심됨" ✕ → "<strong>좌측 상완에 멍 3개 관찰, 본인은 낙상이라 설명, 배우자는 야간 배회라 설명</strong>" ○) — 멍의 위치·개수, 설명의 불일치, 계좌 이체 사실, 접촉 부재 기간</li>
+<li>★★ <strong>신고 → 노인보호전문기관 현장조사 → 사례판정 → (필요하면) 분리·학대피해노인 전용쉼터</strong> — 지역 기관 38곳 + 중앙 1곳, 쉼터 20곳</li>
+<li>★ 남는 과제: ① <strong>발견</strong>(신고에 의존하는 체계에서 가장 취약한 사례는 신고되지 않음) ② <strong>노노학대</strong>(분리·처벌만으론 한계 → 돌봄 지원과 결합) ③ <strong>경제적 학대</strong>(치매안심재산관리지원서비스 2026 시범 → 2028 본사업)</li>
+<li>★★★ 실습(서정례·김재복 씨): <strong>신체적 + 경제적 학대 의심을 동시에</strong> 다루기 / 두 사람 설명의 <strong>불일치</strong> / 신고를 망설이는 이유마다 답하기</li>
+</ul>
+<h2>5. 12장 노인빈곤 (12주차)</h2>
+<ul>
+<li>★★★ 오늘의 뼈대: ① <strong>세 사람 모두 어렵지만 통계는 두 사람만 센다</strong> ② <strong>세 사람에게 필요한 것이 각각 다르다</strong></li>
+<li>★★ <strong>상대적 빈곤율</strong> = 중위소득 <strong>50%</strong> 미만 — 절대적 결핍이 아니라 <strong>사회의 일반 수준에 비해 얼마나 뒤처졌나</strong></li>
+<li>★★★ <strong>지표의 한계</strong>: ① <strong>자산 미반영</strong>(집은 있고 현금 없는 노인 — 한국은 실물자산 집중) ② 가구 단위 ③ 지출·필요 미반영 ④ <strong>한 시점의 소득</strong>만 → <strong>일하는 빈곤</strong>(최동환 씨: 지금 빈곤하지 않음 ≠ 언제든 빈곤해질 수 있음)</li>
+<li>★★ 한국 노인빈곤율 약 <strong>40%(39.8%)</strong>, OECD 최고 수준 — "열 명 중 넷 vs 스무 명 중 하나, <strong>다른 종류의 상황</strong>"</li>
+<li>★★★ 원인: <strong>압축적 이행</strong> — "<strong>개인이 준비를 안 한 게 아니라 준비할 제도가 없었다</strong>" / 국민연금 급여 차이 = <strong>가입 기간의 차이</strong></li>
+<li>★★★ <strong>생애과정의 불평등</strong> — 노동시장 배제, 여성 노동의 비공식성, 은퇴 후 소득 공백이 <strong>노년기 이전에</strong> 형성 → <strong>노인만 대상으로 한 대책은 한계</strong></li>
+<li>★★★ <strong>빈곤의 여성화(feminization of poverty)</strong> — 수급률·수급액·빈곤율의 성별 격차</li>
+<li>★★ 소득 구성: 근로·사업소득이 절반 이상, 사적 이전 감소 → <strong>"자녀 지원이 줄어든 자리를 공적 제도가 못 메우면 남는 건 계속 일하는 것"</strong> (일의 역설)</li>
+<li>★★ 제도: <strong>기초연금</strong>(약 34만 9,700원, 하위 <strong>70%</strong>, 비기여 — "넓게 지급되지만 얇다") / <strong>기초생활보장 노인 10.7% vs 빈곤율 약 40% → 약 30%p 사각지대</strong> / <strong>노인일자리</strong>(장기요양 등급자·생계급여 수급자는 참여 불가 → ★★ <strong>가장 필요한 사람이 가장 접근하기 어려움</strong>)</li>
+<li>★★★ <strong>"제도들이 각자 경계를 그었고 그 경계가 겹치며 생긴 공백 — 그런 공백을 알아보는 것이 여러분에게 중요하다"</strong></li>
+<li>★★ <strong>신청주의 + 내면화</strong> → "우리 때는 다 이렇게 살았어" → ★★ <strong>권리의 틀</strong>("이건 받으실 권리입니다")이 신청률 차이를 만든다</li>
+<li>★★★ 활동 1: 세 사람에게 <strong>가장 먼저</strong> 필요한 것 — 박순임(가입 이력 없음) <strong>급여 신청·주거</strong> / 최동환(일하는 빈곤) <strong>고용 안정·건강</strong> / 강말녀(돌봄 필요) <strong>급여 + 참여 활동</strong></li>
+<li>★★★ 활동 2: <strong>기초연금 A안(현행 유지 — 65세 이상 70%에게 월 약 35만 원, 넓게·보편성) vs B안(하위 40%에게 월 약 60만 원, 좁고 두텁게·선별성, 총 재정은 같음)</strong> — <strong>하나를 반드시 고르고 근거 3개 + 손해를 보는 사람을 구체적으로</strong></li>
+<li>★★ 함께 쓸 논점: 강말녀 씨처럼 <strong>생계급여 수급자는 기초연금이 올라도 그만큼 생계급여가 줄어</strong> 형편이 거의 그대로("줬다 뺏는 기초연금") / 교수님 "<strong>내 몫을 떼어 남에게 준다는 설득은 매우 어렵다</strong>"(게임 이론 예시)</li>
+</ul>
+<h2>6. 13장 죽음과 사별 + 복잡성 애도 (13주차)</h2>
+<ul>
+<li>★★ 전제: <strong>사별 이후의 슬픔은 병이 아니다</strong> — 고칠 대상으로 다루지 않음</li>
+<li>★★ <strong>집단적 상실 — 세월호</strong> (11/25): 유가족은 <strong>PHQ-9(우울)·PCL-5(외상)·ICG(복잡성 애도)</strong> 모두 전문가 의뢰 기준선보다 훨씬 높음 / 지역 비교 CES-D <strong>안산(약 10.5~11) &gt; 경기(약 8)</strong>, 진도도 높음(16점 이상 의뢰 권장) → <strong>가까이 사는 사람의 비극적 죽음은 간접적으로도 같은 아픔</strong> / "왜 죽었는지 모른다" = <strong>원인과 책임을 모르는 죽음</strong></li>
+<li>★ 정상 애도: <strong>2~3개월 사이 급감 후 완만</strong> ↔ 복잡성 애도: 줄지 않고 악화</li>
+<li>★★ 준비되지 않은 죽음의 문제: <strong>당사자 의사가 반영되지 않음</strong> (서만식 씨: 의향서 없음 → "각자가 기억하는 아버지의 말"뿐)</li>
+<li>★★ 연명의료결정제도: "<strong>결정은 있고 돌봄은 비어 있다</strong>" / 등록과 이행의 간극</li>
+<li>★★★ <strong>이중과정모형 (Stroebe &amp; Schut, 1999)</strong> — 오늘의 핵심
+<ul>
+<li>① 사별은 <strong>스트레스</strong> → <strong>대처(coping)</strong>의 문제</li>
+<li>② <strong>상실 지향</strong>(그리워하고 슬퍼하기, 기억 되새김) ↔ <strong>회복 지향</strong>(새 일상·새 역할·관계 다시 맺기) 사이를 <strong>오가는 것(oscillation)</strong></li>
+<li>★★★ <strong>진동이 가장 중요</strong> — 한쪽에만 머물면(계속 슬퍼하기만 / 아무 일 없던 듯 일상만) <strong>둘 다 병리적</strong></li>
+<li>★★ 노경자 씨의 "모순"(울다가 노래교실) = <strong>모순이 아니다</strong>, 진동을 <strong>병리로 읽지 않기</strong></li>
+</ul></li>
+<li>★★★ <strong>퀴블러로스 5단계</strong>(부정-분노-타협-우울-수용)는 <strong>자신의 죽음</strong>에 대한 이론 → <strong>사별에 적용하면 효과 없음</strong></li>
+<li>★★ <strong>복잡성 애도</strong>: 약 5%, 시간이 지나도 지속·<strong>악화</strong> (자살 생각 6주 &lt; 10개월) / 회복 쪽에만 머문 <strong>지연된 애도 → 신체 질환</strong></li>
+<li>★★ 위험 요인: 사별 전 우울, 인지 왜곡, <strong>아동기 트라우마</strong>, 애착 / <strong>자녀 사망</strong>, 의존도 높은 결혼, 낮은 사회적 지지 / <strong>갑작스러운·자살</strong>에 의한 죽음</li>
+<li>★★ 측정: DSM-5 <strong>PCBD</strong>(1년, 비판 있음) / <strong>ICG</strong> — <strong>25점 주의, 30점 이상 전문적 도움</strong></li>
+<li>★★★ <strong>치료할 것인가</strong>: <strong>모두에게 치료할 필요는 없다, 도움이 필요한 사람에게는 반드시</strong> / <strong>CGT(Shear) = 유일하게 검증된 치료</strong>, IPT보다 효과적</li>
+<li>★★ 일상의 도움: <strong>곁에 있기</strong>, ★★★ <strong>이중과정모형 알려 주기</strong>("대부분 이렇게 왔다 갔다 하며 산다" → 죄책감 완화)</li>
+<li>★★ 실천 원칙 6: 고인 <strong>이름 부르기</strong> / <strong>의미 부여하지 않기</strong>("좋은 곳 가셨을 것" ✕) / <strong>비교하지 않기</strong> / <strong>기한 정하지 않기</strong> / "필요하면 연락하세요"보다 <strong>특정한 날·특정한 일</strong> 제안 / <strong>기념일 기억하기</strong></li>
+<li>★★★ 실습: <strong>아들에게 어머니 상태를 이중과정모형으로, 전문 용어 없이 설명하기</strong> (→ <code>13주차/노인복지론 1123-오프라인활동 모범답안</code>)</li>
+</ul>
+<blockquote><p>예시: "어머님이 어떤 날은 울고 어떤 날은 노래교실에 가시는 건 이상한 게 아니에요. 슬퍼하는 시간과 새 생활에 적응하는 시간을 오가는 게 건강하게 애도하는 모습이에요. 한쪽만 있을 때가 오히려 걱정할 때예요. 기일이나 명절처럼 다시 힘들어지는 날에 먼저 연락드려 주세요."</p></blockquote>
+<hr>
+<h2>7. 예상 논증 문제 (오프라인 활동 기반)</h2>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>#</th>
+<th>문제</th>
+<th>답안 핵심</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>★★★ 기초연금을 <strong>넓게(현행 70%)</strong> 갈 것인가 <strong>두텁게(대상 축소·급여 인상)</strong> 갈 것인가. 하나를 고르고 근거 3개, 손해를 보는 사람을 구체적으로</td>
+<td>넓게: <strong>낙인 최소화·신청 장벽↓·행정비용↓·정치적 지속성</strong> / 두텁게: <strong>빈곤 격차 해소·효과성·재정 집중</strong> / 손해: 넓게 → 박순임 씨처럼 다른 소득이 없는 사람에게 급여가 얇음, 두텁게 → 최동환 씨처럼 경계선 위의 사람이 탈락</td>
+</tr>
+<tr>
+<td>2</td>
+<td>★★★ "제가 나쁜 딸인가요" — 사회복지사로서 응답</td>
+<td>공감 → 재구성(양가감정은 정상) → 행동 번역(BPSD = 표현) → 구체적 조치(쉼터·단기보호·가족 지원) → 경과 정보 / <strong>펄린 모형</strong>으로 1·2차 스트레스 나누고 <strong>사회적 지지</strong> 연결</td>
+</tr>
+<tr>
+<td>3</td>
+<td>★★★ 학대 의심 사례(서 씨 부부) — 판단과 대응</td>
+<td><strong>4기준 적용</strong>, 신체 + 경제 동시, 설명 불일치 / <strong>신고 조건은 정황</strong> / <strong>안전 먼저 → 구조적 해결(돌봄자 지원)</strong> / <strong>사실 기록</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>★★★ 자살 위험 신호(조병철 씨) — 무엇을 보고 어떻게 반응하나</td>
+<td>신호 <strong>네 범주가 겹침</strong>, 갑작스러운 평온 / <strong>직접 묻기</strong>, 들은 말 되돌려 주기 / <strong>확신 없이 공유</strong> / 위기 + 배경 개입</td>
+</tr>
+<tr>
+<td>5</td>
+<td>★★★ 사별한 노인의 가족에게 상태 설명</td>
+<td><strong>이중과정모형, 진동은 정상</strong> / 퀴블러로스를 사별에 쓰지 않는 이유 / 실천 원칙 6 / 복잡성 애도면 ICG·CGT 연결</td>
+</tr>
+<tr>
+<td>6</td>
+<td>★★ 노년기 우울 — 낙인을 건드리지 않는 서비스 권유</td>
+<td>신체 증상으로 드러나는 우울, 네 기준, GDS는 선별, 장벽 4가지, 권유 문장 4요소</td>
+</tr>
+<tr>
+<td>7</td>
+<td>★★ "안전을 이유로 한 외출 제한"은 보호인가 권리 침해인가</td>
+<td>시혜 vs <strong>인권 기반</strong>(당사자가 결정 주체), 선의의 권리 침해, 정당화 조건(위험의 크기·대안·당사자 참여)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>★★ (예상) <strong>AIP(지역사회 거주)는 누구에게 좋은가</strong> — 치매 노인을 집에서 돌보는 정책을 비판적으로 평가</td>
+<td>비용 1.8배 차이는 <strong>무급 가족 돌봄</strong>으로 메워짐 / 펄린 1·2차 스트레스 / <strong>주거·돌봄 지원 없이 AIP를 말하면 SIP(갇혀 버림)</strong> — 종교와 사회복지 통합돌봄과도 연결</td>
+</tr>
+<tr>
+<td>9</td>
+<td>★★ (예상) <strong>"노인 문제는 노인만의 문제가 아니다"</strong> — 빈곤·우울·학대 중 둘 이상을 엮어 논증</td>
+<td><strong>생애과정의 불평등</strong> → 빈곤 → 고립·우울 → 자살 위험 / 돌봄 부담 → 노노학대 / 공통 해법 = <strong>일상적 접점의 발견 + 권리의 틀</strong></td>
+</tr>
+<tr>
+<td>10</td>
+<td>★★ (예상) <strong>"확신이 없으면 기다려야 하는가"</strong> — 자살 위험·학대 의심 두 사례에서 같은 원칙 설명</td>
+<td><strong>확신은 보고의 조건이 아니다</strong>(8장) = <strong>신고 조건은 정황</strong>(11장) / 감지 단계 공유가 체계 / 사실 기록 / 신고 ≠ 분리</td>
+</tr>
+</tbody>
+</table>
+</div>
+<blockquote><p>⚠ 8~10번은 교수님이 직접 낸 활동이 아니라 <strong>여러 장을 엮어 묻는 종합형 예상</strong>입니다. 중간고사도 "사각지대 발생 이유 + 포착 방안"처럼 <strong>한 사례에 두 하위 문항</strong>이 붙는 구조였으니, 각 문제를 <strong>(1) 원인·판단 (2) 대응·실천</strong> 두 부분으로 나눠 쓰는 연습을 하세요.</p></blockquote>
+<hr>
+<h2>7-2. 출제 예상 — 이렇게 쓰면 된다 (모범 답안)</h2>
+<blockquote><p>아래는 <strong>오프라인 활동 + 교수님 정리 + 중간고사 채점 기준</strong>(포착 → 접근까지 이어 쓰면 만점)을 합쳐 만든 예시입니다. 그대로 외우기보다 <strong>뼈대(굵은 글씨)</strong> 를 외우고 내 문장으로 쓰세요.</p></blockquote>
+<h3>예상 ① ★★★ 기초연금 — A안(현행 70%·약 35만 원) vs B안(하위 40%·약 60만 원)</h3>
+<p><strong>A안을 고른 답안 예시</strong></p>
+<ul>
+<li><strong>서론</strong> — 같은 재정이라면 대상을 줄여 급여를 높이는 B안이 효과적으로 보이지만, 나는 <strong>A안(현행 유지)</strong> 을 택한다. 한국 노인빈곤의 핵심은 급여 수준보다 <strong>누가 빠지는가(사각지대)</strong> 이기 때문이다.</li>
+<li><strong>본론 1 — 지표의 불완전함</strong> — 하위 40%를 가리려면 소득·재산 지표에 기대야 하는데, 상대적 빈곤율은 <strong>자산을 반영하지 못하고 한 시점의 소득만</strong> 본다. 집은 있지만 현금이 없는 노인, 지금은 일해서 빈곤선 위에 있지만 언제든 떨어질 수 있는 <strong>최동환 씨 같은 일하는 빈곤층</strong>은 B안에서 탈락한다. 불완전한 판정으로 대상을 줄이는 위험이 너무 크다.</li>
+<li><strong>본론 2 — 낙인과 신청주의</strong> — 대상이 "가장 가난한 40%"가 되면 기초연금은 <strong>'가난한 사람이 받는 돈'</strong> 이 된다. 이미 "우리 때는 다 이렇게 살았어"라는 <strong>내면화</strong>가 강한 세대에게 낙인은 신청을 막는다. 넓게 주는 제도는 "<strong>이건 받으실 권리입니다</strong>"라는 <strong>권리의 틀</strong>을 지키기 쉽다.</li>
+<li><strong>본론 3 — 다른 제도와의 경계</strong> — 기초생활보장은 노인의 10.7%만 받아 빈곤율(약 40%)과 <strong>약 30%p의 사각지대</strong>가 있다. 기초연금을 40%로 줄이면 이 공백 위에 <strong>또 하나의 경계</strong>를 긋게 된다. 교수님 말처럼 "제도들이 각자 경계를 그었고 그 경계가 겹치며 생긴 공백"을 키우는 선택이다.</li>
+<li><strong>반론과 손해 보는 사람</strong> — A안에서 가장 아쉬운 사람은 <strong>박순임 씨</strong>(국민연금 가입 이력 없음)다. 다른 소득이 없어 35만 원으로는 생계와 주거비가 부족하다. 그래서 A안을 유지하되 <strong>주거급여·생계급여 연계를 강화</strong>하고, 생계급여 수급자에게 기초연금만큼 급여가 깎이는 문제("줬다 뺏는 기초연금")를 고쳐야 한다.</li>
+<li><strong>결론</strong> — 기초연금은 넓게 지키고, 가장 가난한 사람의 <strong>두께는 다른 제도로 더한다</strong>. 정책엔 늘 <strong>철학(보편성)과 재정</strong>이 함께 작동하며, 나는 누구도 빠지지 않는 쪽을 먼저 지키겠다.</li>
+</ul>
+<p><strong>B안을 고를 때 바꿀 뼈대</strong>: ① 같은 돈이면 60만 원이 <strong>빈곤 완화 효과</strong>가 크다 ② <strong>빈곤 격차</strong>(빈곤선과의 거리)가 큰 하위층에 집중 ③ 하위층은 <strong>사적이전소득</strong>이 더 부족해 공적이전이 메워야 한다 / 손해: <strong>30~70% 구간</strong>(최동환 씨처럼 경계선 위)의 <strong>상실감</strong>과 탈락 → 노인일자리·고용 안정 대책을 함께</p>
+<h3>예상 ② ★★★ 서정례·김재복 씨 부부 — 학대인가, 어떻게 대응하나</h3>
+<ul>
+<li><strong>(1) 판단 — 4기준 적용</strong>
+<ul>
+<li><strong>결과 &gt; 의도</strong>: 남편이 일부러 그랬는지 모르지만 <strong>멍이 있다</strong>. 아들이 도우려 했든 아니든 서 씨는 <strong>자기 연금에 접근하지 못한다</strong>.</li>
+<li><strong>동의</strong>: 통장 관리에 동의했다고 해도, <strong>사용처를 모르고 철회할 수 없다면</strong> 유효한 동의가 아니다 (6개월간 아들을 못 만남).</li>
+<li><strong>힘의 불균형</strong>: 편마비로 남편 없이는 생활할 수 없다 → 저항·탈출 불가.</li>
+<li><strong>반복성</strong>: 멍이 여러 개, <strong>두 사람의 설명 불일치</strong>(낙상 vs 야간 배회), 통장 문제 6개월 지속.</li>
+<li>→ <strong>신체적 학대 + 경제적 학대 의심을 동시에</strong> 다뤄야 한다. "학대로 보기 어렵다"고 결론 내리면 <strong>학대가 유지된다</strong>.</li>
+</ul></li>
+<li><strong>(2) 대응</strong>
+<ul>
+<li><strong>신고의 조건은 확신이 아니라 정황</strong> — 판단할 것은 학대 여부가 아니라 <strong>확인이 필요한 정황이 있느냐</strong>. 사회복지 종사자는 <strong>신고의무자</strong>.</li>
+<li><strong>신고 ≠ 분리</strong> — 현장조사 → 사례판정 → 필요할 때만 분리(전용쉼터).</li>
+<li><strong>기록은 사실로</strong> — "좌측 상완 멍 3개, 본인은 낙상, 배우자는 야간 배회라 설명", 자동이체 사실, 접촉 부재 기간.</li>
+<li><strong>남편은 가해자이자 피해자일 수 있다</strong>(85세, 3년 혼자 돌봄, 고혈압·관절염 = <strong>노노학대 구조</strong>). 그러나 <strong>순서는 안전 먼저</strong>, 그다음 <strong>돌봄 부담 경감</strong>(방문요양 시간 확대, 주야간보호, 단기보호)과 <strong>재산관리 지원</strong>.</li>
+</ul></li>
+<li><strong>결론 문장</strong>: "이해한다는 것이 안전 조치를 미루는 이유가 되어서는 안 된다. 안전을 확보한 뒤, 두 사람 모두를 지원하는 구조적 개입으로 간다."</li>
+</ul>
+<h3>예상 ③ ★★★ 최은주 씨 — "제가 나쁜 딸인가요" (펄린 모형으로)</h3>
+<ul>
+<li><strong>(1) 분석 — 펄린 모형</strong>: <strong>1차 스트레스</strong>(식사·배설 수발, 새벽 각성, "집에 가야 한다"·"네가 가져갔지" 같은 BPSD, 늘 대기하는 경계) → <strong>2차 스트레스</strong>(일을 그만둠 = 경제·역할 상실, 친구 단절, 남동생은 돈만 보냄) → 불면·가슴 답답함·양가감정 → <strong>우울로 넘어갈 위험</strong>. 중간에서 막는 것은 <strong>사회적 지지</strong>(정서·정보·물질).</li>
+<li><strong>(2) 응답</strong>: <strong>공감</strong>("3년을 혼자 감당하셨어요") → <strong>재구성</strong>(시설을 생각하는 마음은 사랑이 부족해서가 아니라 <strong>지속 불가능한 구조</strong> 때문, 양가감정은 정상) → <strong>행동 번역</strong>(집에 가자 = 안전 요구, 의심 = 빈 기억을 메우는 해석) → <strong>구체적 조치</strong>(주야간보호 시간 확대, 단기보호, 장기요양 <strong>가족휴가제</strong>, 자조 모임, 남동생과 역할 재조정) → <strong>경과 정보</strong>(다음 단계를 미리 알고 시설 입소를 <strong>준비</strong>하는 것과 죄책감 속에서 <strong>떠밀려</strong> 결정하는 것은 다르다)</li>
+<li>★★★ 주의: <strong>관점의 전환은 이해를 돕는 것이지 부담을 없애는 것이 아니다</strong> — "어머님 말씀은 표현이에요"로 끝내면 안 되고 <strong>실제 부담을 줄이는 조치</strong>까지 써야 만점</li>
+</ul>
+<h3>예상 ④ ★★★ 조병철 씨 — 자살 위험 신호</h3>
+<ul>
+<li><strong>(1) 무엇을 보나</strong>: <strong>두 달 안에 신호 세 가지가 한 방향으로 겹침</strong>(경고 신호는 네 범주), 특히 <strong>오래 우울하던 사람의 갑작스러운 평온</strong>(결정 뒤의 평온일 수 있음). 공통 정서 = <strong>"짐이 된다는 느낌"</strong>. 신호는 하나로 오지 않으니 <strong>기록</strong>해서 이어 붙인다.</li>
+<li><strong>(2) 어떻게 반응하나</strong>: <strong>직접 묻기</strong>("혹시 죽고 싶다는 생각까지 하신 적 있으세요?") → "그렇다"면 <strong>그다음 반응이 더 중요</strong> — 웃음으로 물러서게 두지 말고 <strong>들은 말을 되돌려 주기</strong>("그만큼 힘드셨다는 거네요") → <strong>확신 없이 그날 공유</strong>(생활지원사 → 전담사회복지사) → <strong>위기 개입 + 배경 개입</strong>(빈곤·고립·통증)</li>
+<li>반대 사례도 쓰기: "아프고 외로우셨으니 그럴 만하다"는 <strong>연령차별</strong>(30대라면 그렇게 말할까?)</li>
+</ul>
+<h3>예상 ⑤ ★★★ 노경자 씨 — 아들에게 어머니 상태 설명 (이중과정모형)</h3>
+<ul>
+<li><strong>핵심 문장</strong>: "울다가 노래교실에 가시는 건 모순이 아니라 <strong>슬퍼하는 시간과 새 생활에 적응하는 시간을 오가는</strong>, 건강한 애도예요. <strong>한쪽에만 머물 때</strong>가 걱정할 때예요."</li>
+<li>덧붙일 것: 퀴블러로스 5단계는 <strong>자기 죽음</strong>에 대한 이론이라 사별엔 맞지 않음(순서대로 거쳐야 정상인 게 아님) / <strong>기한 정하지 않기, 비교하지 않기, 의미 부여하지 않기</strong> / 기일·명절 같은 <strong>특정한 날에 먼저 연락</strong> / 몇 달이 지나도 <strong>악화</strong>되면 ICG 확인 → 30점 이상이면 <strong>CGT</strong> 연결</li>
+<li>★★ 이 설명 자체가 개입이다 — <strong>이중과정모형을 알려 주면 죄책감이 줄어든다</strong></li>
+</ul>
+<hr>
+<h2>7-3. 개념 이름 확인 (논증 답안에 정확히 써야 점수가 나는 용어)</h2>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>이런 내용을 쓰려면</th>
+<th>이 이름으로</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>노인 우울을 선별하는 척도</td>
+<td><strong>GDS</strong> (진단 ✕, 선별 ○)</td>
+</tr>
+<tr>
+<td>"늙으면 다 그래"라고 넘기는 장벽</td>
+<td><strong>정상화</strong></td>
+</tr>
+<tr>
+<td>돌봄 스트레스가 1차·2차를 거쳐 우울로 가는 모형</td>
+<td><strong>펄린의 돌봄 스트레스 모형</strong></td>
+</tr>
+<tr>
+<td>치매의 "문제행동"을 부르는 정확한 말</td>
+<td><strong>BPSD(행동심리증상)</strong> = 표현</td>
+</tr>
+<tr>
+<td>살던 곳에서 나이 들기</td>
+<td><strong>AIP(Aging in Place)</strong></td>
+</tr>
+<tr>
+<td>당사자가 결정의 주체인 실천</td>
+<td><strong>인권 기반 관점</strong> (↔ 시혜적·욕구 기반)</td>
+</tr>
+<tr>
+<td>배우자가 배우자를 학대</td>
+<td><strong>노노학대</strong></td>
+</tr>
+<tr>
+<td>나이에 대한 편견을 본인이 받아들임</td>
+<td><strong>연령차별의 내면화</strong></td>
+</tr>
+<tr>
+<td>중위소득 50% 미만</td>
+<td><strong>상대적 빈곤</strong></td>
+</tr>
+<tr>
+<td>짧은 기간에 산업화·고령화가 겹침</td>
+<td><strong>압축적 이행</strong></td>
+</tr>
+<tr>
+<td>여성 노인에게 빈곤이 몰림</td>
+<td><strong>빈곤의 여성화</strong></td>
+</tr>
+<tr>
+<td>일해도 빈곤선 근처</td>
+<td><strong>일하는 빈곤</strong></td>
+</tr>
+<tr>
+<td>신청해야만 받는 구조</td>
+<td><strong>신청주의</strong></td>
+</tr>
+<tr>
+<td>상실과 회복 사이를 오감</td>
+<td><strong>이중과정모형(Stroebe &amp; Schut, 1999)의 진동(oscillation)</strong></td>
+</tr>
+<tr>
+<td>시간이 지나도 줄지 않는 애도</td>
+<td><strong>복잡성 애도</strong> (측정 <strong>ICG</strong>, 치료 <strong>CGT</strong>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2>8. 마지막 체크리스트</h2>
+<ul>
+<li>[ ] 오프라인 활동 질문 7개에 <strong>내 문장으로</strong> 답을 써 봤다</li>
+<li>[ ] <strong>펄린 모형</strong> 그림(배경 → 1차 → 2차 → 결과, 중간에 사회적 지지)을 그릴 수 있다</li>
+<li>[ ] <strong>이중과정모형</strong>의 두 축과 <strong>진동</strong>을 전문 용어 없이 설명할 수 있다</li>
+<li>[ ] 학대 판단 <strong>4기준</strong>, 시혜·욕구·<strong>인권 기반</strong> 3관점</li>
+<li>[ ] 빈곤 지표의 <strong>한계</strong>, <strong>압축적 이행</strong>, <strong>빈곤의 여성화</strong>, 기초연금 <strong>넓게 vs 두텁게</strong></li>
+<li>[ ] 세 원칙: <strong>알아차리고 연결 / 확신은 조건이 아니다 / 권리의 틀</strong></li>
+<li>[ ] 14장(마지막 강의) 내용 추가 확인</li>
+</ul>
+<footer class="gen">이 문서는 마크다운 원본에서 자동 변환되었습니다.</footer>
+</div>
+</body>
+</html>

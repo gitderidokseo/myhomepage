@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스피치의 이해 — 기말 학습자료 (기말 발표 준비)</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#faf9f7;--surface:#ffffff;--ink:#1b1a19;--muted:#6c6762;--faint:#8f8a84;
+  --line:#e7e3dc;--line-soft:#f0ece6;
+  --accent:#0d7a6f;--accent-ink:#0d7a6f;--accent-soft:#e8f4f2;
+  --code-bg:#f4f1ec;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#16171a;--surface:#1e2024;--ink:#e9e6e1;--muted:#a7a29b;--faint:#8b857e;
+    --line:#32353b;--line-soft:#282b30;
+    --accent:#58c2b4;--accent-ink:#7ad2c5;--accent-soft:#1c2f2d;
+    --code-bg:#22252a;
+  }
+}
+body{background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","\B9D1\C740 \ACE0\B515",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.8;-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding-block:40px;padding-left:20px;padding-right:20px}
+h1{font-size:1.85rem;line-height:1.3;margin:0 0 26px;padding-bottom:16px;border-bottom:3px solid var(--accent);
+  letter-spacing:-.02em;font-weight:750}
+h2{font-size:1.25rem;margin:44px 0 14px;padding-left:13px;border-left:4px solid var(--accent);
+  line-height:1.4;letter-spacing:-.01em;font-weight:700}
+h3{font-size:1.05rem;margin:28px 0 9px;color:var(--accent-ink);font-weight:700}
+h4{font-size:.97rem;margin:20px 0 7px;font-weight:700}
+h5,h6{font-size:.92rem;margin:16px 0 6px;font-weight:700;color:var(--muted)}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 15px;padding-left:24px}
+li{margin-bottom:7px}
+li>ul,li>ol{margin-top:7px;margin-bottom:4px}
+strong{font-weight:700}
+em{font-style:italic}
+del{color:var(--faint)}
+a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"D2Coding",monospace;font-size:.89em;
+  background:var(--code-bg);padding:2px 6px;border-radius:4px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:15px 17px;overflow-x:auto;margin:18px 0;line-height:1.6}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre}
+blockquote{margin:18px 0;padding:13px 18px;border-left:4px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 8px 8px 0}
+blockquote p:last-child{margin-bottom:0}
+blockquote h1,blockquote h2,blockquote h3{margin-top:4px;border:0;padding:0}
+blockquote h1{font-size:1.25rem;margin-bottom:6px;padding-bottom:0}
+blockquote h2{font-size:1.1rem;margin-bottom:6px}
+.tablewrap{overflow-x:auto;margin:18px 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:420px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--line-soft);font-weight:700;font-size:.85rem}
+td:first-child{font-weight:600}
+footer.gen{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
+  font-size:.8rem;color:var(--faint)}
+@media (max-width:520px){
+  body{font-size:15px}
+  .wrap{padding-block:28px}
+  h1{font-size:1.42rem}
+  h2{font-size:1.1rem}
+}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.55}
+  .wrap{padding:0;max-width:none}
+  h2,h3{page-break-after:avoid}
+  pre,blockquote,table,.tablewrap{page-break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>스피치의 이해 — 기말 학습자료 (기말 발표 준비)</h1>
+<blockquote><p><strong>기말</strong> ★★★ <strong>기말 발표 "나의 행복" — 1인당 6분</strong> (10/29 예고편을 발전시킨 것) · 날짜는 LMS 확인 <strong>함께 볼 범위</strong> 7강 시각화·유머(10/22) · 예고편 피드백(10/29) · 8강 변곡점 ①(11/5) · 9강 변곡점 ② 강세·속도·리듬·포즈(11/12) <strong>출처</strong> <code>8주차 1022</code>, <code>9주차 1029</code>, <code>10주차 1105</code>, <code>11주차 1112</code> 정리 노트와 슬라이드</p>
+<p><strong>별표</strong> ★★★ 교수님이 직접 강조·요건으로 말한 것 / ★★ 핵심 / ★ 보충 ⚠ 11/19·11/26 수업은 녹음이 없어 빠져 있습니다. 그 사이 추가 공지가 있었는지 LMS를 확인하세요. 필기시험이 따로 있다면 아래 2절 이론 정리를 쓰세요.</p></blockquote>
+<hr>
+<h2>1. 기말 발표 요건 ★★★</h2>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>항목</th>
+<th>내용</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>주제</td>
+<td>★★★ <strong>"나의 행복"</strong></td>
+</tr>
+<tr>
+<td>시간</td>
+<td>★★★ <strong>1인당 6분 — 요건을 꼭 채울 것. 질문이 없어도 6분 안에는 내려갈 수 없음</strong></td>
+</tr>
+<tr>
+<td>형식</td>
+<td>★★★ <strong>프레젠테이션 / 영상 / 나와서 영상과 섞어 설명</strong> — 모두 가능</td>
+</tr>
+<tr>
+<td>가산점</td>
+<td>★★★ <strong>다른 사람 발표에 적절한 질문을 하면 가산점</strong></td>
+</tr>
+<tr>
+<td>대본</td>
+<td>★★★ <strong>변곡점 표시는 필수</strong>(형광펜·색·밑줄·볼드) — "변곡점 찾기는 숙제" (11/12) · 대본에 <strong>▲ 표시</strong> (11/5)</td>
+</tr>
+<tr>
+<td>1분 스피치</td>
+<td>★★ 못해도 <strong>감점 없음</strong>, 잘하면 <strong>가산점</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>★★ 예고편 피드백에서 피할 점 (10/29)</h3>
+<ul>
+<li>기말에 <strong>무엇을 말할지 정하지 못한</strong> 예고편</li>
+<li>"행복"을 막연하게 나열 — <strong>하나의 장면·사건</strong>으로 좁히기</li>
+<li>★★ 좋은 예: <strong>낯설게 하기</strong>(여행을 "범죄 자백" 형식으로 → "상습 여행범의 최종 자백은 기말 발표에서") — 핵심과 예고편 구조가 맞아떨어짐</li>
+</ul>
+<hr>
+<h2>2. 발표에 바로 쓰는 기법</h2>
+<h3>★★★ 7강 — 설계, 시각화, 유머 (10/22)</h3>
+<ul>
+<li>★★★ 말을 잘하는 데 가장 중요한 것은 <strong>틀(설계)</strong>, 그다음이 <strong>시각화와 유머</strong></li>
+<li>★★★ <strong>처음에 무조건 훅을 던져라</strong> (E클래스 1분 스피치 자료) — <strong>첫 3초</strong></li>
+<li>★★ 근거 이론</li>
+</ul>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>이론</th>
+<th>학자</th>
+<th>핵심</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>이중 부호화</td>
+<td><strong>파비오(1971)</strong></td>
+<td>언어 + 이미지 두 채널을 동시에 자극하면 기억 극대화</td>
+</tr>
+<tr>
+<td>픽토리얼 우월성</td>
+<td><strong>메디나</strong>《브레인 룰스》(2008)</td>
+<td>72시간 후 구두만 <strong>10%</strong> vs 구두+이미지 <strong>65%</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>★★ 시각화 4대 이론: ① <strong>쿨레쇼프 효과</strong>(병치의 힘) ② <strong>파노프스키 도상학</strong>(해석 3단계) ③ <strong>게슈탈트 전경과 배경</strong>(루빈의 컵) ④ <strong>낯설게 하기(시클롭스키)</strong> · <strong>고립 효과(폰 레스토프, 1933)</strong> — 검은 글자 속 빨간 글자 하나</li>
+<li>★ <strong>빙산 이론(헤밍웨이)</strong> — 1/8만 보여 주고 7/8은 감춘다 / <strong>데이터의 서사화(한스 로슬링)</strong></li>
+<li>★★ 유머: 3대 고전 이론 <strong>우월(홉스) / 부조화(칸트) / 해소(프로이트)</strong>, 6대 실전 원리(기대 뒤집기·<strong>콜백</strong> 등) — <strong>청중과 함께 웃기</strong></li>
+<li>★ 교수님 권유: 친구에게 찍어 달라고 해서 <strong>손과 몸 움직임</strong> 확인</li>
+</ul>
+<h3>★★★ 8강 — 변곡점 ① (11/5)</h3>
+<ul>
+<li>★★★ <strong>"변곡점을 의도적으로 쓸 수 있느냐가 스피치의 관건"</strong> — 방향이 바뀌는 곳, 핵심이 태어나는 곳</li>
+<li>★★ 필요한 4가지 이유: <strong>인지 부하 감소</strong>(밀러 7±2) / <strong>주의 회복</strong> / <strong>의미의 정확한 전달</strong>(끊어 읽기) / <strong>진정성의 노출</strong></li>
+<li>★★ 변곡점 <strong>3가지 유형</strong>과 신호어 (정보 변곡점: "호흡을 가로채 훅 들어오는" 느낌 — 천천히 말하는 것도 변곡점)</li>
+<li>★★ 몸의 도구: <strong>발음</strong>(명료함 — 자음 vs 모음) / <strong>발성</strong>(흉식 vs <strong>복식</strong>) / <strong>호흡</strong>(사고의 여백) / <strong>공명</strong>(공명강 3가지)</li>
+<li>★★ <strong>침묵 vs 정적</strong> — 의도된 침묵의 디자인</li>
+<li>★ 기초 이론: <strong>청킹</strong>, <strong>서열 위치 효과</strong>(처음과 끝 → 변곡점 직후에 핵심 배치), 서사 구조(절정 = 가장 큰 변곡점)</li>
+<li>★★ 연습 권유: <strong>소리 내어 또박또박 책 읽기, 가능하면 어려운 책</strong></li>
+</ul>
+<h3>★★★ 9강 — 변곡점 ② 음성 연출 4요소 (11/12)</h3>
+<ul>
+<li>★★★ <strong>성량과 발음 중 하나를 고르라면 발음</strong> (가까이 가면 작은 소리로도 충분)</li>
+<li>★★ 변곡점 구조: <strong>평상시 흐름 → 변화의 신호</strong>("자, 여기 집중해 주세요") <strong>→ 변곡점 → 새로운 흐름</strong></li>
+<li>★★★ 4요소는 <strong>지난주(발성·호흡)와 합쳐서</strong> 쓴다 — 변곡점은 한 가지 방법으로 만들어지지 않음</li>
+</ul>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>요소</th>
+<th>역할</th>
+<th>핵심</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>강세</strong></td>
+<td>의미 부각</td>
+<td>★★ <strong>명료도 + 길이 + 높낮이</strong>, ★★★ <strong>선택과 집중 — 모든 단어를 강조하면 의미 상실</strong> / 첫 음절, 형용사구 강조 / ★★ <strong>강조할 단어 앞에 포즈</strong></td>
+</tr>
+<tr>
+<td><strong>속도</strong></td>
+<td>완급 조절</td>
+<td>빠름 = 긴박, 느림 = 무게 / <strong>인지 부하 조절</strong>(청중은 키워드로 기억) / ★★ 느려도 <strong>호흡이 이어지면</strong> 감동 (〈킹스 스피치〉)</td>
+</tr>
+<tr>
+<td><strong>리듬</strong></td>
+<td>흐름 변화</td>
+<td><strong>반복으로 안정감 → 의도적 파괴</strong>, 장문·단문 섞기</td>
+</tr>
+<tr>
+<td>★★★ <strong>포즈</strong></td>
+<td>의도적 여백</td>
+<td><strong>4기능: 의미의 쉼 · 기대의 쉼 · 감정의 쉼 · 반응의 쉼</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>★★★ <strong>대본 실습 4단계</strong>: ① 의미 흐름 파악(눈으로 읽기) → ② <strong>감정 변화 지점</strong> 찾기 → ③ <strong>도구 배치</strong>(강세·속도·리듬·포즈) → ④ <strong>선택적 변화</strong> 낭독</li>
+<li>★★ 왜 의미 파악이 먼저인가: 나는 텍스트와 사전 지식이 있지만 <strong>청중은 아무 무기 없이 온다</strong></li>
+<li>★ <strong>줄리언 트레저</strong>(TED): 발표 전 <strong>6가지 워밍업</strong>(팔 올려 숨쉬기, 입술 brrr, 혀 굴리기, 사이렌…), 습관적으로 크게 말하는 <strong>sodcasting</strong> 주의</li>
+<li>★★ 최종 점검: 청중 생각의 <strong>전환 지점</strong>을 알고, 가장 중요한 부분에 <strong>감정 유발 시점</strong>을 전략적으로</li>
+</ul>
+<hr>
+<h2>3. "나의 행복" 6분 설계 템플릿</h2>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>시간</th>
+<th>구간</th>
+<th>할 일</th>
+<th>쓰는 기법</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0:00–0:30</td>
+<td><strong>훅</strong></td>
+<td>질문·반전·장면 하나로 시작 (예고편의 장치 이어 쓰기)</td>
+<td>★★★ 첫 3초, 낯설게 하기</td>
+</tr>
+<tr>
+<td>0:30–1:30</td>
+<td><strong>나의 행복은 무엇인가</strong></td>
+<td>한 문장 정의 + 왜 이 주제인지</td>
+<td>강세 1~2단어만</td>
+</tr>
+<tr>
+<td>1:30–3:30</td>
+<td><strong>장면·사건</strong></td>
+<td>행복을 느낀 <strong>구체적 장면</strong> 1~2개 (사진·영상)</td>
+<td>시각화, 전경과 배경, 빙산</td>
+</tr>
+<tr>
+<td>3:30–4:30</td>
+<td><strong>변곡점</strong></td>
+<td>"그런데…" — 생각이 바뀐 순간</td>
+<td>★★★ 변화의 신호 → <strong>포즈</strong> → 낮은 목소리</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td><strong>지금의 나</strong></td>
+<td>그래서 지금 어떻게 살고 있나</td>
+<td>속도 늦추기, 호흡 잇기</td>
+</tr>
+<tr>
+<td>5:30–6:00</td>
+<td><strong>마무리</strong></td>
+<td>첫 훅을 다시 불러오기</td>
+<td><strong>콜백</strong>, 마지막 포즈</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>★★★ 리허설 체크리스트</h3>
+<ul>
+<li>[ ] <strong>6분을 넘기지도, 모자라지도 않게</strong> 시간을 재며 2번 이상 연습</li>
+<li>[ ] 대본에 <strong>변곡점·강조 단어·포즈</strong> 표시 (▲, 색, 밑줄)</li>
+<li>[ ] 강조 단어는 <strong>한 문장에 하나</strong> — 다 강조하지 않기</li>
+<li>[ ] <strong>발음 &gt; 성량</strong> — 어려운 단어는 또박또박</li>
+<li>[ ] 슬라이드는 <strong>글보다 이미지</strong>, 한 장에 한 메시지</li>
+<li>[ ] 친구에게 찍어 달라고 해서 <strong>손·몸·시선</strong> 확인</li>
+<li>[ ] 발표 전 <strong>워밍업</strong> (숨쉬기, 입술 풀기, 사이렌)</li>
+<li>[ ] 다른 사람 발표 때 할 <strong>질문 1~2개</strong> 준비 (★★★ 가산점)</li>
+</ul>
+<hr>
+<h2>4. 출제 예상 — 발표 평가 기준과 질의응답</h2>
+<blockquote><p>⚠ 교수님이 채점 기준표를 공개하진 않았습니다. 아래는 <strong>수업에서 요건·강조로 말한 것</strong>을 평가 항목으로 바꿔 본 <strong>예상</strong>입니다.</p></blockquote>
+<h3>4-1. 교수님이 볼 것 같은 평가 항목 (예상)</h3>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>항목</th>
+<th>근거가 된 수업</th>
+<th>내 발표에서 확인</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>시간 6분 준수</strong></td>
+<td>★★★ 요건 (질문이 없어도 6분 전엔 못 내려감)</td>
+<td>5:45~6:15 사이로 맞추기</td>
+</tr>
+<tr>
+<td><strong>설계(틀)</strong></td>
+<td>★★★ 7강 "가장 중요한 것은 틀"</td>
+<td>훅 → 정의 → 장면 → 변곡점 → 지금 → 콜백</td>
+</tr>
+<tr>
+<td><strong>첫 3초 훅</strong></td>
+<td>★★★ 7강</td>
+<td>첫 문장을 질문·반전·장면으로</td>
+</tr>
+<tr>
+<td><strong>예고편과의 연결</strong></td>
+<td>10/29 피드백</td>
+<td>예고편의 장치를 첫 부분에 다시 씀</td>
+</tr>
+<tr>
+<td><strong>변곡점 설계</strong></td>
+<td>★★★ 8·9강</td>
+<td>대본에 ▲ 표시, 변화의 신호 → 포즈</td>
+</tr>
+<tr>
+<td><strong>음성 연출</strong></td>
+<td>★★★ 9강</td>
+<td>강세는 한 문장에 하나, 발음 &gt; 성량, 포즈 4기능</td>
+</tr>
+<tr>
+<td><strong>시각화</strong></td>
+<td>7강</td>
+<td>이미지 &gt; 글, 한 장에 한 메시지, 고립 효과(강조색 하나)</td>
+</tr>
+<tr>
+<td><strong>유머·공감</strong></td>
+<td>7강</td>
+<td>청중과 함께 웃기, 콜백</td>
+</tr>
+<tr>
+<td><strong>질문 참여</strong></td>
+<td>★★★ 가산점</td>
+<td>다른 발표 2개 이상에 질문</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>4-2. 내 발표에 들어올 수 있는 질문 (미리 답 준비)</h3>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>예상 질문</th>
+<th>답의 방향</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>"그 행복이 앞으로도 계속될 거라고 생각하나요?"</td>
+<td>변하는 게 당연 → 지금 내가 그것을 지키는 방법</td>
+</tr>
+<tr>
+<td>"행복을 느끼지 못할 때는 어떻게 하나요?"</td>
+<td>구체적 행동 하나 (발표 속 장면과 연결)</td>
+</tr>
+<tr>
+<td>"왜 그 장면을 골랐나요?"</td>
+<td>변곡점 — 생각이 바뀐 순간이기 때문</td>
+</tr>
+<tr>
+<td>"다른 사람에게도 그 방법을 권하나요?"</td>
+<td>내 경험의 범위에서 말하기 (일반화 피하기)</td>
+</tr>
+<tr>
+<td>"예고편과 달라진 점은?"</td>
+<td>예고편에서 남긴 질문에 오늘 답했다는 구조</td>
+</tr>
+</tbody>
+</table>
+</div>
+<blockquote><p>💡 질문을 받으면: <strong>질문을 한 번 되받아 말하기</strong>("○○에 대한 질문이시죠?") → <strong>한 문장 결론 먼저</strong> → 근거 하나 → "좋은 질문 감사합니다". 대답 앞에 <strong>짧은 포즈</strong>도 변곡점처럼 쓰기.</p></blockquote>
+<h3>4-3. 다른 사람에게 할 "좋은 질문" 틀 (가산점)</h3>
+<ol>
+<li><strong>장면 질문</strong> — "그 순간 가장 먼저 든 생각은 무엇이었나요?"</li>
+<li><strong>변곡점 질문</strong> — "행복에 대한 생각이 바뀐 계기가 그 일 말고도 있었나요?"</li>
+<li><strong>확장 질문</strong> — "그 행복을 10년 뒤에도 지키려면 무엇이 필요할까요?"</li>
+<li><strong>기법 질문</strong> — "슬라이드에 ○○ 사진 하나만 쓰신 이유가 있나요?" (시각화를 알아본다는 신호)</li>
+</ol>
+<h3>4-4. 필기·구두 확인이 있을 경우 — 단답 예상</h3>
+<div class="tablewrap">
+<table>
+<thead><tr>
+<th>질문</th>
+<th>답</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>언어 + 이미지 두 채널을 쓰면 기억이 커진다</td>
+<td>이중 부호화 (파비오, 1971)</td>
+</tr>
+<tr>
+<td>72시간 뒤 구두만 10% vs 구두+이미지 65%</td>
+<td>픽토리얼 우월성 (메디나)</td>
+</tr>
+<tr>
+<td>두 장면을 붙이면 새 의미가 생긴다</td>
+<td>쿨레쇼프 효과</td>
+</tr>
+<tr>
+<td>익숙한 것을 낯설게 보이게</td>
+<td>낯설게 하기 (시클롭스키)</td>
+</tr>
+<tr>
+<td>검은 글자 속 빨간 글자 하나가 기억된다</td>
+<td>고립 효과 (폰 레스토프)</td>
+</tr>
+<tr>
+<td>1/8만 보여 주고 7/8은 감춘다</td>
+<td>빙산 이론 (헤밍웨이)</td>
+</tr>
+<tr>
+<td>유머 3대 이론</td>
+<td>우월(홉스) / 부조화(칸트) / 해소(프로이트)</td>
+</tr>
+<tr>
+<td>앞에서 한 말을 뒤에서 다시 불러와 웃기기</td>
+<td>콜백</td>
+</tr>
+<tr>
+<td>사람이 한 번에 기억하는 덩어리 수</td>
+<td>7±2 (밀러)</td>
+</tr>
+<tr>
+<td>처음과 끝이 잘 기억된다</td>
+<td>서열 위치 효과</td>
+</tr>
+<tr>
+<td>성량과 발음 중 하나를 고른다면</td>
+<td>발음</td>
+</tr>
+<tr>
+<td>음성 연출 4요소</td>
+<td>강세 · 속도 · 리듬 · 포즈</td>
+</tr>
+<tr>
+<td>포즈의 4기능</td>
+<td>의미의 쉼 · 기대의 쉼 · 감정의 쉼 · 반응의 쉼</td>
+</tr>
+<tr>
+<td>강세를 만드는 3요소</td>
+<td>명료도 · 길이 · 높낮이</td>
+</tr>
+<tr>
+<td>대본 실습 4단계</td>
+<td>의미 흐름 파악 → 감정 변화 지점 → 도구 배치 → 선택적 변화 낭독</td>
+</tr>
+<tr>
+<td>발표 전 6가지 워밍업을 제안한 TED 연사</td>
+<td>줄리언 트레저</td>
+</tr>
+</tbody>
+</table>
+</div>
+<footer class="gen">이 문서는 마크다운 원본에서 자동 변환되었습니다.</footer>
+</div>
+</body>
+</html>
